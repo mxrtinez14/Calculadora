@@ -1,0 +1,123 @@
+
+/*
+    .nombreDeClase    agarrar los elementos de esa clase
+    #identificadorUnico      agarra solo un elemento con ese id
+    el codigo es entre llaves {  }
+*/
+
+
+/*
+    .nombreDeClase    agarrar los elementos de esa clase
+    #identificadorUnico      agarra solo un elemento con ese id
+    el codigo es entre llaves {  }
+*/
+
+.contenedor-botones {
+    -fx-vgap: 15px;
+    -fx-hgap: 15px;
+}
+
+.contenedor-botones Button {
+    -fx-min-width:   80px;
+    -fx-min-height:  80px;
+    -fx-font-size: 26px;
+    -fx-border-radius:  20px;
+    -fx-background-radius:  20px;
+    -fx-font-weight: bold;
+}
+
+/* EFECTO PARA QUE CUANDO SE PONGA EL CURSOR SE HAGA UN HUNDIMIENTO */
+.contenedor-botones Button:pressed {
+    -fx-border-radius:  20px;
+    -fx-background-radius:  20px;
+}
+
+
+/* 
+    BOTON BLANCO
+*/
+.contenedor-botones Button.btnBlanco {
+    -fx-background-color: #F0F2F5;
+    -fx-text-fill: #333333;
+    -fx-border-color: transparent;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.08), 8, 0, 4, 4);
+}
+
+.contenedor-botones Button.btnBlanco:hover {
+    -fx-background-color: #E2E5E9;
+}
+
+.contenedor-botones Button.btnBlanco:pressed {
+    -fx-effect: innershadow(three-pass-box, rgba(0,0,0,0.08), 5, 0, 2, 2);
+}
+
+
+/* 
+    BOTON ROJOS 
+*/
+.contenedor-botones Button.btnRojo {
+    -fx-background-color: #F06A57;
+    -fx-text-fill: white;
+    -fx-border-color: transparent;
+    -fx-effect: dropshadow(three-pass-box, rgba(240, 106, 87, 0.25), 8, 0, 4, 4);
+}
+
+.contenedor-botones Button.btnRojo:hover {
+    -fx-background-color: #F28C7E;
+}
+
+.contenedor-botones Button.btnRojo:pressed {
+    -fx-effect: innershadow(three-pass-box, rgba(0,0,0,0.15), 5, 0, 2, 2);
+}
+
+/* 
+    BOTON NARANJA
+*/
+.contenedor-botones Button.btnNaranja {
+    -fx-background-color: #F7A853;
+    -fx-text-fill: white;
+    -fx-border-color: transparent;
+    -fx-effect: dropshadow(three-pass-box, rgba(247, 168, 83, 0.25), 8, 0, 4, 4);
+}
+
+.contenedor-botones Button.btnNaranja:hover {
+    -fx-background-color: #F9BF7F;
+}
+
+.contenedor-botones Button.btnNaranja:pressed {
+    -fx-effect: innershadow(three-pass-box, rgba(0,0,0,0.15), 5, 0, 2, 2);
+}
+
+
+/* 
+    BOTON VERDE
+*/
+.contenedor-botones Button.btnVerde {
+    -fx-background-color: #59B878;
+    -fx-text-fill: white;
+    -fx-border-color: transparent;
+    -fx-effect: dropshadow(three-pass-box, rgba(89, 184, 120, 0.25), 8, 0, 4, 4);
+}
+
+.contenedor-botones Button.btnVerde:hover {
+    -fx-background-color: #7DC995;
+}
+
+.contenedor-botones Button.btnVerde:pressed {
+    -fx-effect: innershadow(three-pass-box, rgba(0,0,0,0.15), 5, 0, 2, 2);
+}
+
+
+.contenedor-botones Button:focused {
+    -fx-border-color: transparent;
+    -fx-border-width: 0px;
+    -fx-background-color: radial-gradient(
+        center 50% 50%,
+        radius 100%,
+        #64B5F6,
+        #1565C0
+        );
+    -fx-text-fill: white;
+}
+
+

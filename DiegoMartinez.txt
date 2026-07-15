@@ -1,0 +1,17 @@
+Diego Josue Martinez Pirir - 2023307 / IN4AM
+
+Colores: 
+- Blanco hueso ultra-claro
+- Gris claro suave
+- Gris oscuro 
+- Gris claro neumórfico
+- Coral o Rojo pastel 
+- Naranja cálido 
+- Verde esmeralda 
+
+Elegi estos colores por que tiene unos colores que
+a mi parecer son tonos neutros y suaves para que no
+canse mucho la vista, guias de color para cada
+funcion matematica como el color rojo que borra,
+el naranja que agrupa los operadores logicos y el
+verde que destaca el boton de igua.
